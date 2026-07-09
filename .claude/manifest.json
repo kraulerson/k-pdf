@@ -1,10 +1,12 @@
 {
-  "frameworkVersion": "3.0.0",
+  "frameworkVersion": "4.3.0",
   "frameworkRepo": "kraulerson/claude-dev-framework",
   "localClonePath": "~/.claude-dev-framework",
-  "lastSyncDate": "2026-04-02T00:00:00Z",
+  "lastSyncDate": "2026-07-09T17:20:36Z",
   "profile": "desktop-app",
-  "profileInherits": ["_base"],
+  "profileInherits": [
+    "_base"
+  ],
   "files": {},
   "activeRules": [
     "evaluate-before-implement",
@@ -23,19 +25,30 @@
   ],
   "activeHooks": [
     "session-start",
+    "compliance-reinforce",
+    "config-guard",
     "enforce-evaluate",
     "enforce-superpowers",
     "stop-checklist",
-    "pre-compact-reminder",
-    "skill-tracker",
+    "session-end",
+    "marker-tracker",
     "marker-guard",
+    "enforce-plan-tracking",
+    "enforce-context7",
+    "verification-gate",
     "pre-commit-checks",
     "branch-safety"
   ],
   "projectConfig": {
     "_base": {
-      "sourceExtensions": [".py", ".qss"],
-      "protectedBranches": ["main"]
+      "sourceExtensions": [
+        ".py",
+        ".qss"
+      ],
+      "protectedBranches": [
+        "main"
+      ],
+      "verificationGates": []
     },
     "branches": []
   },
@@ -48,5 +61,6 @@
     },
     "discoveryDate": "2026-04-02",
     "lastReviewDate": "2026-04-02"
-  }
+  },
+  "frameworkCommit": "0396a1a"
 }
